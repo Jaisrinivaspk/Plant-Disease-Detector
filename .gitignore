@@ -1,0 +1,29 @@
+# --- Python cache / environment ---
+__pycache__/
+*.pyc
+.venv/
+env/
+venv/
+*.egg-info/
+
+# --- Data (too large for GitHub) ---
+data/
+datasets/
+*.zip
+*.tar
+*.rar
+*.csv
+*.xlsx
+
+# --- Models ---
+models/*.h5
+!models/best_model_efficientnetv2b0.h5   # ✅ Keep this one
+
+# --- Notebooks / system files ---
+notebooks/.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Reports / PDFs ---
+*.pdf
