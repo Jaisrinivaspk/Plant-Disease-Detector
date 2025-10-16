@@ -32,7 +32,7 @@ The model was trained using the **PlantVillage Dataset**, a public dataset conta
 > The dataset is not included in this repository due to its large size.  
 > To retrain the model, download and place the processed images inside:
 > ```
-> data/plant_resized/
+> data/plant_village/
 > ```
 
 ---
